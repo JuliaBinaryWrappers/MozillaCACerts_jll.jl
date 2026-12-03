@@ -1,6 +1,6 @@
 [MozillaCACerts]
-git-tree-sha1 = "a39a180ce74ef38a106a4528b6807f29bbf14942"
+git-tree-sha1 = "ccfdbcb4876871217e12d6b2c9fbaa1ccf065c95"
 
     [[MozillaCACerts.download]]
-    sha256 = "38c970fd1946ca52c03fba95d8edf8f22f9a1d662d811b3cb38f3fd6bac68c04"
-    url = "https://github.com/JuliaBinaryWrappers/MozillaCACerts_jll.jl/releases/download/MozillaCACerts-v2026.11.5+0/MozillaCACerts.v2026.11.5.any.tar.gz"
+    sha256 = "9617b55465daed4da69a26542b379d8a3f79c0879d615a34b77bcc7347d513c2"
+    url = "https://github.com/JuliaBinaryWrappers/MozillaCACerts_jll.jl/releases/download/MozillaCACerts-v2026.12.3+0/MozillaCACerts.v2026.12.3.any.tar.gz"
